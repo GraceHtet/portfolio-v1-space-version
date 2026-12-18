@@ -22,8 +22,8 @@ const HomeAbout = () => {
         <h1 ref={ref}>About me</h1>
         <p className='intro'>
           Hello!<br/>
-          I am <span className="name">Thiri Htet Htet Aung</span> (aka <span className="name">Grace</span>),<br/><i>Mid-Level</i> <span className="highlight">Ruby On Rails</span> developer. <br/>
-            I have always been passionate about creating and designing websites that are both visually appealing and user-friendly.
+          I am <span className="name">Thiri Htet Htet Aung</span> (aka <span className="name">Grace</span>),<br/><i>Senior</i> <span className="highlight">Ruby On Rails</span> developer. <br/>
+            I build full-stack Rails products end to end, from database and APIs to Hotwire UIs, and I lead a small team that ships them.
         </p>
         <Button name='See more...' link='/about'/>
       </div>

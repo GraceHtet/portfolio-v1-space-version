@@ -3,7 +3,6 @@ import moneyTracker from '../assets/img/projects/moneyTracker.png';
 import houseRent from '../assets/img/projects/houseRent.png';
 import challengeCode from '../assets/img/projects/challengeCode.png';
 import spiritualEvent from '../assets/img/projects/spiritualEvent.png';
-import spaceTraveller from '../assets/img/projects/spaceTraveller.png';
 import leaderBoard from '../assets/img/projects/leaderBoard.png';
 import mathMagician from '../assets/img/projects/mathMagician.png';
 
@@ -28,17 +27,15 @@ const all = [
     type: 'group',
     img: houseRent,
     live: 'https://house-rent-new5.onrender.com/',
-    source: 'https://github.com/alexiscyber14/house-rent-backend',
   },
   {
     id: 3,
     name: 'Money Tracker',
     description:
-      'Money Tracker App is an app that helps you to manage your budget. You can create your category and transactions. You can also see your budget report.',
-    language: ['Ruby', 'Rails', 'Heroku'],
+      'Money Tracker App is an app that helps you to manage your budget. You can create your category and transactions. You can also see your budget report. Upgraded in 2026 to Rails 7.2 with 0 known vulnerabilities.',
+    language: ['Ruby', 'Rails', 'GitHub'],
     type: 'solo',
     img: moneyTracker,
-    live: 'https://money-tracker-rails-6abdef4b7828.herokuapp.com/',
     source: 'https://github.com/GraceHtet/budget-app',
   },
   {
@@ -64,16 +61,6 @@ const all = [
   },
   {
     id: 6,
-    name: 'Space Traveller Hub',
-    description:
-      "Space Travelers' Hub is a web application for a company that provides commercial and scientific space travel services. The application will allow users to book rockets and join selected space missions.",
-    language: ['JavaScript', 'React', 'Render'],
-    type: 'group',
-    img: spaceTraveller,
-    live: 'https://space-traveler-hub-qaca.onrender.com/',
-  },
-  {
-    id: 7,
     name: 'Leaderboard',
     description:
       'You can see the scores from others which are fetched from API. And you can also add your score. Once you refresh the page, you will see your result in the table.',
@@ -84,14 +71,13 @@ const all = [
     source: 'https://github.com/GraceHtet/leaderboard',
   },
   {
-    id: 8,
+    id: 7,
     name: 'Math Magician',
     description:
       'This is the calculator page where you can do arithmetical operations. You can do addition, subtraction, multiplication, division.',
     language: ['JavaScript', 'React', 'Render'],
     type: 'mini',
     img: mathMagician,
-    live: 'https://math-magician-8u3i.onrender.com/',
     source: 'https://github.com/GraceHtet/mathMagician',
   },
 ];

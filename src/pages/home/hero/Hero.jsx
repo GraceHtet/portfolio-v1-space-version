@@ -35,7 +35,7 @@ const Hero = () => {
           <br/>
           <span className={style.name}>I&apos;m Grace.</span>
           <br/>
-          Turn your dream website into a stunning reality.
+          I build reliable, full-stack Ruby on Rails products.
         </p>
       <img src={moon} className={`p-abs ${style['hero-moon']} planet`} style={fadeUp} alt='moon' />
       <img src={mars} className={`p-abs ${style['hero-mars']} planet`} style={fadeRightDown} alt='mars' />

@@ -19,9 +19,9 @@ const Detail = () => {
         <p className="detail" >
         My coding journey started in 2022 with HTML, CSS, JS, React, and Ruby On Rails at Microverse, a remote software development program that offered me a chance to continue my developer journey. <br/>
         During Microverse, I had to study online and did pair programming with people worldwide for about a year.<br/>
-        I have honed my skills in front-end and back-end development, as well as database management and server-side scripting. My ultimate goal is to build websites that not only meet the needs of my clients but also exceed their expectations in terms of functionality and design.  <br/>
+        I have honed my skills in front-end and back-end development, as well as database management and server-side scripting. Today I work as a Senior Ruby on Rails developer: I build features from the database to the UI, design REST APIs, run background jobs, lead a team of 5 and mentor junior developers.  <br/>
         <br/>
-        I can help you build a product, feature, or website. Take a look at my works.
+        Take a look at my work.
         </p>
         <a href='/project' className="btn">Project &gt;&gt;</a>
       </div>  

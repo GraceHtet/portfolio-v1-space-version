@@ -19,7 +19,7 @@ const Card = ({card}) => {
         })}
         </ul>
         <div className="btn-group">
-          <Button name='Live' link={card.live} />
+          {card.live && <Button name='Live' link={card.live} />}
           {card.source && <Button name='Source' link={card.source} />}
         </div>
       </div>
